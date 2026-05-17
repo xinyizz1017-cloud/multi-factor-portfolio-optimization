@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+prices.csv
+features.csv
+predictions.csv
+weights.csv
+backtest_returns.csv
+performance_summary.csv
